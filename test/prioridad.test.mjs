@@ -22,3 +22,8 @@ test("rechaza valores sin tipo numérico", () => {
     assert.throws(() => prioridad(dias), RangeError);
   }
 });
+
+test("regresión del límite entre 2 y 3 días", () => {
+  assert.equal(prioridad(2), "urgente");
+  assert.equal(prioridad(3), "urgente");
+});
