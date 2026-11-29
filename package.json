@@ -1,0 +1,19 @@
+{
+  "name": "miguel-barajas-ev09-calidad",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test test/prioridad.test.mjs",
+    "test:fail": "node --test experimentos/fallo-controlado.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2"
+  }
+}
