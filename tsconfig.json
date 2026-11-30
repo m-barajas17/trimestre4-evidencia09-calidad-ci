@@ -1,12 +1,13 @@
 {
   "compilerOptions": {
-    "allowJs": true,
-    "checkJs": true,
-    "noEmit": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
     "strict": true,
-    "target": "ES2024",
-    "module": "NodeNext",
+    "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["src/**/*.mjs"]
+  "include": [
+    "src"
+  ]
 }
